@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Custom */
+:root{
+    --rgb:rgb(102, 112, 154);
+    --blue: #00bcd4;
+    --black: #121212;
+    --dark-blue: #274548af;
+    --white: #fff;
+    --bg-black: #0f0929;
+    --bg:rgb(79, 85, 108);
+    --btn-hover: #029db1;
+    --bt-gray: #262626;
+    --btn-shadow: 0px 3px 10px #029db1;
+    --hover-shadow: 0 10px 10px #03819243;
+    --bg-form: #292929;
+    --tran-slate: translatey(-4px);
+}
+body{
+    background-color: var(--bg);
+}
+header{
+    background-color: var(--bg-black);
+    color: var(--white);
+    display: flex;
+    justify-content:center;
+    padding: 12px /* 150px */;
+    align-items: center;
+}
+
+header .navbox h1{
+    font-size: 30px;
+    font-family: sans-serif;
+    gap: center;
+    color: #bdbcc2;
+}
+
+main{
+   /*  background-color: var(--bg-black); */
+   /*  color: var(--white); */
+    /* justify-content: space-between;
+    margin: center;
+    align-items: center;
+    padding: 50px 150px;
+    font-family: sans-serif;
+    gap: 22px; */
+    margin-top: 40px;
+    display: block;
+    unicode-bidi: isolate;
+}
+main .item{
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 4px;
+}
+main .item1{
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--black);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 4px;
+}
+
+main .item2{
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--bt-gray);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 4px;
+}
+main .item3{
+    width: 50%;
+    margin: 20px auto;
+    background-color: rgb(94, 93, 93);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 4px;
+}
+
+main p{
+    font-size: 18px;
+    padding: 10px 0;
+    display: block;
+    unicode-bidi: isolate;
+}
+main h3{
+    display: block;
+    font-size: 22px;
+    margin: 1px 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+main .btn button{
+    padding: 8px 15px;
+    color: white;
+    background-color: blue;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 4px;
+}
+main .btn button:hover{
+    transform: rotateY(-20);
+    background-color: #140558;
+}
+.footer{
+    margin-top: 50px;
+    background-color: #0f0929;
+    padding: 20px;
+    text-align: center;
+}
+.footer button{
+    padding: 10px 25px;
+    background-color: blue;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.footer button:hover{
+    transform: rotateY(-20);
+    background-color: #10024ff0;
+}
+.footer button{
+    background-color: #bdbcc2;
+    color: rgb(24, 24, 24);
+    font-size: 15px;
+}

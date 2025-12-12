@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Wite: white;
+    --blue: #36b057;
+    --black: #000000;
+    --gray: gray;
+}
+
+body {
+    background-color: white;
+}
+
+header {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 150px;
+    box-shadow: 0 0 5px gray;
+    position: sticky;
+    top: 0;
+}
+
+section {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+header .nav-logo h3 {
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: var(--black);
+    font-size: 28px;
+}
+
+h3 {
+    display: block;
+    margin: 1px 0;
+    unicode-bidi: isolate;
+}
+
+header .nav-logo span {
+    color: var(--blue);
+}
+
+header .nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+li {
+    display: list-item;
+    unicode-bidi: isolate;
+}
+
+header .nav-menu li .Sign-in {
+    padding: 12px 20px;
+    background-color: var(--blue);
+    color: var(--Wite);
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+header .nav-menu li a {
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: var(--gray);
+    display: block;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+header .nav-menu li a:hover {
+    color: var(--blue);
+}
+
+header .nav-menu li .Sign-in:hover {
+    transform: translateY(-2);
+    background-color: #074423f0;
+}
+
+div {
+    margin-top: 50px;
+    display: block;
+    unicode-bidi: isolate;
+}
+
+/* div .container{
+    width: 60%;
+    margin: 20px auto;
+    background-color: var(--Wite);
+    border: 1px solid gray;
+    border-radius: 8px;
+    box-shadow: 0 0 3px gray;
+    justify-content: space-between;
+    margin-top: 12px;
+    display: block;
+    padding: 20px;
+} */
+div .container h3 {
+    margin: 10px 10px;
+    font-size: 22px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+div .container p {
+    margin: 12px 10px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+div .container .btn {
+    width: 40%;
+    margin: 1px 10px;
+    margin-top: 1px;
+}
+
+div .container .btn button {
+    width: 100px;
+    height: 35px;
+    cursor: pointer;
+    background-color: var(--blue);
+    border-radius: 5px;
+    border: 0 solid gray;
+    transition: all 0.3s;
+}
+
+div .container .btn button:hover {
+    transform: rotate(20);
+    background-color: #074423f0;
+}
+
+div .containerbox1 {
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--Wite);
+    border: 1px solid gray;
+    border-radius: 8px;
+    box-shadow: 0 0 3px gray;
+    justify-content: space-between;
+    margin-top: 10px;
+    display: block;
+    padding: 18px;
+}
+
+div .containerbox2 {
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--black);
+    color: var(--Wite);
+    border: 1px solid gray;
+    border-radius: 8px;
+    box-shadow: 0 0 3px gray;
+    justify-content: space-between;
+    margin-top: 12px;
+    display: block;
+    padding: 18px;
+}
+
+div .containerbox3 {
+    width: 50%;
+    margin: 20px auto;
+    background-color: var(--gray);
+    border: 1px solid gray;
+    border-radius: 8px;
+    box-shadow: 0 0 3px gray;
+    justify-content: space-between;
+    margin-top: 12px;
+    display: block;
+    padding: 18px;
+}
+
+footer {
+    width: 100%;
+    height: 40px;
+    background-color: var(--black);
+}
+
+footer .pa {
+    padding: 10px 150px;
+    color: var(--Wite);
+    display: flex;
+    margin: 10px;
+    justify-content: center;
+    font-size: 14px;
+}
+footer .ya span{
+    font-size: 14px ;
+    font-family: sans-serif;
+    color: white;
+    gap: 10px;
+}
+footer .ya span u{
+    font-size: 18px;
+}
